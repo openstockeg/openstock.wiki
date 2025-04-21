@@ -1,0 +1,107 @@
+# Key Functional Requirements
+
+## English
+- **Core Features**:
+  - **ERP Modules** (Inspired by Odoo):
+    - **Inventory Management**: Real-time tracking of stock across stores and online, with notifications for low stock levels.
+    - **Sales Management**: Invoicing, POS for physical stores, and real-time stock availability for sales teams.
+    - **Customer Management (CRM)**: Tracking customer data and purchase history.
+    - **Accounting**: Tracking revenues, expenses, and financial reporting.
+    - **Purchasing**: Managing purchase orders, suppliers, and invoices.
+    - **Reporting and Analytics**: Sales, inventory, and performance reports.
+  - **Multi-Vendor Marketplace** (Inspired by noon.com):
+    - **Merchant Dashboard**: For adding products, managing storefronts, and tracking sales. Tailored features for:
+      - Manufacturers: Production management (e.g., raw materials tracking, production scheduling).
+      - Wholesalers: Bulk pricing and customer management.
+      - Retailers: Customizable storefronts (e.g., logos, store descriptions).
+    - **Customer Interface**: For browsing products, placing orders, and tracking deliveries.
+    - **Payment Gateway Integration**: Technical integration with payment gateways (e.g., Paymob, Fawry) chosen by merchants. The platform does not process payments but collects a 5% commission per sale.
+    - **Shipping and Logistics**: Technical integration with shipping providers (e.g., Aramex, DHL) chosen by merchants. Logistics partners have accounts to view orders, update delivery status, track shipments, and generate performance reports. Automated customer notifications for delivery status (e.g., email/SMS).
+    - **Reviews System**: Allow customers to rate products and merchants.
+    - **Location-Based Features**: Support for geolocation to enhance customer experience (e.g., suggesting products or shipping options based on location).
+  - **Warehouse Manager Interface** (Within Merchant Interface):
+    - Real-time inventory tracking (quantities, storage locations).
+    - Manage incoming/outgoing goods.
+    - Restocking requests based on minimum stock levels.
+    - Inventory reports (e.g., high-movement products, stagnant stock).
+  - **Logistics Partner Interface**:
+    - View assigned orders for shipping.
+    - Update delivery status (e.g., in transit, delivered).
+    - Track shipments with tracking numbers.
+    - Shipping performance reports (e.g., on-time delivery rate).
+    - Automated customer notifications for delivery status updates (email/SMS).
+  - **Customer Support Interface**:
+    - Manage customer inquiries (support tickets, live chat).
+    - Access order details for issue resolution.
+  - **Accountant Interface**:
+    - Review invoices and financial transactions.
+    - Generate financial reports.
+    - Track payments from customers and merchants.
+  - **Affiliate Marketer Interface**:
+    - Track sales performance (e.g., number of products sold, total sales).
+    - Manage referral links for tracking sales contributions.
+    - Monitor commissions earned from merchants based on sales.
+    - Basic performance reports (e.g., monthly sales statistics).
+  - **Technical Support Interface**:
+    - Manage merchant support requests (e.g., support tickets).
+    - Provide in-system guides for merchants.
+    - Conduct live training sessions.
+    - Create and manage YouTube tutorials for comprehensive platform usage.
+- **Priority (First Release)**:
+  - **ERP**: Inventory Management (with real-time tracking and low-stock notifications), Sales Management (including POS and stock availability), Accounting, Purchasing, and basic reporting.
+  - **Marketplace**: Merchant dashboard (with tailored features for manufacturers, wholesalers, retailers), customer interface (browsing, purchasing, order tracking), reviews system, location-based features, payment (with 5% commission) and shipping integration (with automated notifications).
+  - **Interfaces**: Warehouse managers (within merchant interface), logistics partners, customer support, accountants, affiliate marketers, and technical support.
+
+---
+
+## العربية
+- **الوظائف الأساسية**:
+  - **وحدات ERP** (مستوحاة من Odoo):
+    - **إدارة المخزون**: تتبع المخزون في الوقت الفعلي عبر المتاجر والإنترنت، مع إشعارات بانخفاض المخزون.
+    - **إدارة المبيعات**: الفوترة، نقاط البيع (POS) للمتاجر الفعلية، وتوفر المخزون في الوقت الفعلي لفرق المبيعات.
+    - **إدارة العملاء (CRM)**: تتبع بيانات العملاء وتاريخ الشراء.
+    - **المحاسبة**: تتبع الإيرادات، المصروفات، والتقارير المالية.
+    - **المشتريات**: إدارة طلبات الشراء، الموردين، والفواتير.
+    - **التقارير والتحليلات**: تقارير المبيعات، المخزون، والأداء.
+  - **السوق متعدد التجار** (مستوحى من noon.com):
+    - **لوحة تحكم التجار**: لإضافة المنتجات، إدارة المتاجر، وتتبع المبيعات. ميزات مخصصة لـ:
+      - المصنعين: إدارة الإنتاج (مثل تتبع المواد الخام، جدولة الإنتاج).
+      - تجار الجملة: التسعير حسب الكميات وإدارة العملاء.
+      - تجار التجزئة: واجهات متاجر قابلة للتخصيص (مثل الشعارات، أوصاف المتجر).
+    - **واجهة العملاء**: لتصفح المنتجات، تقديم الطلبات، وتتبع التوصيل.
+    - **تكامل بوابة الدفع**: تكامل تقني مع بوابات دفع يختارها التجار (مثل Paymob، Fawry). المنصة لا تعالج المدفوعات ولكن تحصل على عمولة 5% لكل بيع.
+    - **الشحن واللوجستيات**: تكامل تقني مع شركات شحن يختارها التجار (مثل Aramex، DHL). حسابات لشركاء اللوجستيات لعرض الطلبات، تحديث حالة التوصيل، تتبع الشحنات، وإعداد تقارير الأداء. إشعارات تلقائية للعملاء بحالة التوصيل (مثل البريد الإلكتروني/SMS).
+    - **نظام المراجعات**: السماح للعملاء بتقييم المنتجات والتجار.
+    - **الميزات المعتمدة على الموقع**: دعم تحديد الموقع لتحسين تجربة العملاء (مثل اقتراح منتجات أو خيارات شحن بناءً على الموقع).
+  - **واجهة مديري المخازن** (ضمن واجهة التجار):
+    - تتبع المخزون في الوقت الفعلي (الكميات، مواقع التخزين).
+    - إدارة الواردات/الصادرات.
+    - طلبات إعادة التخزين بناءً على الحد الأدنى للمخزون.
+    - تقارير المخزون (مثل المنتجات الأكثر حركة، المخزون الراكد).
+  - **واجهة شركاء اللوجستيات**:
+    - عرض الطلبات المخصصة للشحن.
+    - تحديث حالة التوصيل (مثل في الطريق، تم التسليم).
+    - تتبع الشحنات بأرقام التتبع.
+    - تقارير أداء الشحن (مثل نسبة التسليم في الوقت المحدد).
+    - إشعارات تلقائية للعملاء بحالة التوصيل.
+  - **واجهة دعم العملاء**:
+    - إدارة استفسارات العملاء (تذاكر الدعم، الدردشة المباشرة).
+    - الوصول إلى تفاصيل الطلبات لحل المشكلات.
+  - **واجهة المحاسبين**:
+    - مراجعة الفواتير والمعاملات المالية.
+    - إعداد التقارير المالية.
+    - تتبع المدفوعات من العملاء والتجار.
+  - **واجهة المسوقين بالعمولة**:
+    - تتبع أداء المبيعات (مثل عدد المنتجات المباعة، إجمالي المبيعات).
+    - إدارة روابط الدعوة لتتبع المبيعات.
+    - مراقبة العمولات المكتسبة من التجار بناءً على المبيعات.
+    - تقارير أداء بسيطة (مثل إحصائيات المبيعات الشهرية).
+  - **واجهة الدعم الفني**:
+    - إدارة طلبات دعم التجار (مثل تذاكر الدعم).
+    - توفير إرشادات داخل النظام للتجار.
+    - إجراء جلسات تدريب مباشرة.
+    - إنشاء وإدارة فيديوهات تعليمية على YouTube لشرح استخدام المنصة.
+- **الأولويات (الإصدار الأول)**:
+  - **ERP**: إدارة المخزون (مع تتبع في الوقت الفعلي وإشعارات بانخفاض المخزون)، إدارة المبيعات (بما في ذلك POS وتوفر المخزون)، المحاسبة، المشتريات، والتقارير الأساسية.
+  - **السوق**: لوحة تحكم التجار (مع ميزات مخصصة للمصنعين، تجار الجملة، وتجار التجزئة)، واجهة العملاء (التصفح، الشراء، تتبع الطلبات)، نظام المراجعات، الميزات المعتمدة على الموقع، تكامل الدفع (مع عمولة 5%) والشحن (مع إشعارات تلقائية).
+  - **الواجهات**: مديرو المخازن (ضمن واجهة التجار)، شركاء اللوجستيات، دعم العملاء، المحاسبون، المسوقون بالعمولة، والدعم الفني.
